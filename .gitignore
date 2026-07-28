@@ -1,0 +1,7 @@
+# Nothing derived from the game belongs in this repo.
+*.pst
+*.bin
+*.cue
+*.iso
+overlay_captures.json
+__pycache__/

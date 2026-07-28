@@ -1,0 +1,12 @@
+{
+  "name": "Invulnerability",
+  "patches": [
+    {
+      "name": "no_damage_store",
+      "addr": "0x8014BCB4",
+      "expect": "A4228EB4",
+      "replace": "00000000",
+      "note": "NOP the sh $v0,0x8EB4($at) inside FUN_8014BC80 so HP is never written"
+    }
+  ]
+}
